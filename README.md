@@ -42,5 +42,8 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 
+[EX NO 3.1(ANAND).pdf](https://github.com/user-attachments/files/35918646/EX.NO.3.1.ANAND.pdf)
+
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
